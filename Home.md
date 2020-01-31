@@ -8,32 +8,39 @@ Editor Window UI is designed for 2019.3, UI will be incorrect but still function
 
 ## Wiki Navigation
 
-[<img align="left" width="80" height="80" src="https://cdn.discordapp.com/attachments/303322663261306880/672428513088897024/Setup_Guide.png">](https://github.com/Misteeps/Ease-Transitions-System/wiki/Setup-Guide)  
+[<img align="left" width="80" height="80" src="https://cdn.discordapp.com/attachments/672601762540027904/672601884183232512/Setup_Guide.png">](https://github.com/Misteeps/Ease-Transitions-System/wiki/Setup-Guide)  
 
 ### [Setup Guide](https://github.com/Misteeps/Ease-Transitions-System/wiki/Setup-Guide)  
 Steps to install and setup ETS in Unity.
 
 ***
 
-[<img align="left" width="80" height="80" src="https://cdn.discordapp.com/attachments/303322663261306880/672428510769315840/How_ETS_Works.png">](https://github.com/Misteeps/Ease-Transitions-System/wiki/How-ETS-Works) 
+[<img align="left" width="80" height="80" src="https://cdn.discordapp.com/attachments/672601762540027904/672601895713374228/How_ETS_Works.png">](https://github.com/Misteeps/Ease-Transitions-System/wiki/How-ETS-Works) 
 
 ### [How ETS Works](https://github.com/Misteeps/Ease-Transitions-System/wiki/How-ETS-Works)  
 Detailed insight on how the system works and how users can edit it to their needs.
 
 ***
 
-[<img align="left" width="80" height="80" src="https://cdn.discordapp.com/attachments/303322663261306880/672428505782288385/Supported_Components.png">](https://github.com/Misteeps/Ease-Transitions-System/wiki/Supported-Components)
+[<img align="left" width="80" height="80" src="https://cdn.discordapp.com/attachments/672601762540027904/672601905511268362/Supported_Components.png">](https://github.com/Misteeps/Ease-Transitions-System/wiki/Supported-Components)
 
 ### [Supported Components](https://github.com/Misteeps/Ease-Transitions-System/wiki/Supported-Components)
 GameObject components and their values that can be transitioned.
 
 ***
 
-[<img align="left" width="80" height="80" src="https://cdn.discordapp.com/attachments/303322663261306880/672428508709912576/Editor_Window.png">](https://github.com/Misteeps/Ease-Transitions-System/wiki/Editor-Window)  
+[<img align="left" width="80" height="80" src="https://cdn.discordapp.com/attachments/672601762540027904/672601914919354378/Editor_Window.png">](https://github.com/Misteeps/Ease-Transitions-System/wiki/Editor-Window)  
 
 ### [Editor Window](https://github.com/Misteeps/Ease-Transitions-System/wiki/Editor-Window)  
 Documentation and usage of the custom editor window.
 
 ***
 
-###### Icon made by [Freepik](https://www.flaticon.com/authors/freepik) from www.flaticon.com
+[<img align="left" width="80" height="80" src="https://cdn.discordapp.com/attachments/672601762540027904/672683759841050629/Icon_5_-_Scripting_API.png">](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API)  
+
+### [Scripting API](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API)  
+Documentation, references, and examples of the ETS code usage.
+
+***
+
+###### Icons made by [Freepik](https://www.flaticon.com/authors/freepik) from www.flaticon.com

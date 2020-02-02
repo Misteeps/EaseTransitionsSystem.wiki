@@ -17,16 +17,15 @@ It is recommended to keep these files in an _**/Editor**_ folder as they are not
 There are more specific hotkeys under the List section, which only affects groups and objects in the list.
 ***
 
-<img align="right" width="401" height="721" src="https://cdn.discordapp.com/attachments/672601762540027904/673514232339496970/Overview.png">
+<img align="right" width="321" height="577" src="https://cdn.discordapp.com/attachments/672601762540027904/673514232339496970/Overview.png">
 
 <img align="middle" width="280" height="36" src="https://cdn.discordapp.com/attachments/672601762540027904/673524277928001576/Section_1_-_Window_Tab.png">
 
 The **Window Tab** can be used to drag and drop the window.  
 
-Right-clicking it will bring up a context menu.  
-The context menu contains 2 custom functions.  
+Right-clicking it will bring up a context menu with 2 custom functions.   
 
-<img align="middle" width="268" height="102" src="https://cdn.discordapp.com/attachments/672601762540027904/673531380273119283/Section_1_-_Window_Tab_-_Context_Menu.png">
+<img align="middle" width="321" height="122" src="https://cdn.discordapp.com/attachments/672601762540027904/673531380273119283/Section_1_-_Window_Tab_-_Context_Menu.png">
 
 > **Refresh Data File**  
 > Useful for when editing any of the ETS.cs files.  

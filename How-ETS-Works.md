@@ -30,7 +30,7 @@ This is responsible for transitioning tObjects in the static list.
 The static list responsible for collecting tObjects is found here.  
 A global time scale variable is also found here.  
 
-<img align="right" width="280" height="628" src="https://cdn.discordapp.com/attachments/672601762540027904/673182066975834141/Transition_Example.gif">
+<img align="right" width="280" height="652" src="https://cdn.discordapp.com/attachments/672601762540027904/673450334441439242/Transition_Example.gif">
 
 ### The Update() function will iterate through the static list of tObjects.  
 

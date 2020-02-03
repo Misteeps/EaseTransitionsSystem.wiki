@@ -12,7 +12,7 @@ Further setup instructions can be found in the [Setup Guide](https://github.com/
 
 ## <img align="middle" width="40%" src="https://cdn.discordapp.com/attachments/673843892621148160/673926453733228564/Section_1_-_Window_Tab.png">
 
-The **Window Tab** can be used to drag and drop the window.  
+The **Window Tab** can be used to drag and dock the window.  
 Right-clicking it will bring up a context menu with 2 custom functions.
 
 <img align="middle" width="40%" src="https://cdn.discordapp.com/attachments/673843892621148160/673926388751007755/Section_1_-_Window_Tab_-_Context_Menu.png">
@@ -29,29 +29,30 @@ Right-clicking it will bring up a context menu with 2 custom functions.
 
 The **Address Bar** shows what is currently selected and any file, group, or object linked to it.
 
-Clicking on the address bar will select whatever is clicked.  
+Clicking on the address bar will select whatever is clicked.
 
 ## <img align="middle" width="40%" src="https://cdn.discordapp.com/attachments/673843892621148160/673926475728158720/Section_3_-_List.png">
 
 The **List** shows a list of all the groups and objects in the data file.  
-It can be used to add, remove, and overall organize groups and objects.  
+It can be used to add, remove, and overall organize groups and objects.
 
 Right-clicking a group or object brings up a context menu.  
-Hotkeys affect the list are at the bottom of the page.
+Hotkeys affecting the list are at the bottom of the page.
 
 ## <img align="middle" width="40%" src="https://cdn.discordapp.com/attachments/673843892621148160/673926487677599744/Section_4_-_Header.png">
 
-The **Header** shows the selection's name and/or reference.  
+The **Header** shows the selection's name and/or reference.
 
 ## <img align="middle" width="40%" src="https://cdn.discordapp.com/attachments/673843892621148160/673926496892485632/Section_5_-_Content_Box.png">
 
-A **Context Box** holds the options or data of a specific setting/type.  
+A **Context Box** holds the options or data of a specific setting/type.
 
 The content box will have a name at the top telling what the contents are.  
-Each content box can be collapsed/expanded with the foldout button on the top left.  
-The content box sometimes has a button to the right for specific actions.  
+The content box can be collapsed/expanded with the foldout button on the top left.  
+The content box sometimes has a button to the right for specific actions.
 
 ### Settings
+
 | | |
 |:---:|:---|
 | Show List | Show/Hide list on the left. Hotkeys affecting the list will still work |
@@ -65,36 +66,45 @@ The content box sometimes has a button to the right for specific actions.
 ### Groups
 
 A list of groups.  
-Groups can added, removed, shifted, renamed, and selected here.  
+Groups can added, removed, shifted, renamed, and selected here.
 
-### GameObjects 
+### GameObjects
 
 A list of GameObjects.  
 GameObjects can added, removed, shifted, renamed, and selected here.  
-If the **[Show Object Names]** setting is enabled, users can search for the GameObject in the names bar instead.  
+If the **[Show Object Names]** setting is enabled, users can search for the GameObject in the names bar instead.
 
 ### Transition Testing
-Allows the testing and visualization of transitions without using the play button.  
+
+Allows the testing and visualization of transitions without using the play button.
 
 ### Import Values
-Sets the start/end of every listed field to the current values in the GameObject.  
+
+Sets the start/end of every listed field to the current values in the GameObject.
 
 ### Ease
+
 Sets the ease options for the transition.  
-Each field can have a seperate ease if the **[Singular Ease]** setting is disabled.  
+Each field can have a seperate ease if the **[Singular Ease]** setting is disabled.
 
 ## <img align="middle" width="40%" src="https://cdn.discordapp.com/attachments/673843892621148160/673926508485672991/Section_6_-_Export_Code.png">
 
 The **Export Code Box** is a context box that allows the user to copy and paste the transition code into their project.  
-This template code automates the collection and transition of GameObjects.  
+This template code can perform the collection, initialization, and transition of GameObjects.
+
+Allowing the transitions to be pasted into code allows the most flexibility and customization for users.  
+Setup and customization of the code can be found in the [Setup Guide](https://github.com/Misteeps/Ease-Transitions-System/wiki/Setup-Guide#script-setup) and [Scripting API](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API).
 
 Users can select specific portions of the code or use the *Copy* button to copy everything.  
-The current selected will affect what code is displayed.  
+The current selected will affect how much templated code is displayed.  
+> * If the data file is selected; all templated code will show.  
+> * If a group is selected; only the function linked to the group will show.  
+> * If an object is selected; only the [SetTransition()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API) lines will show.
 
 **To Use:**
 1. Copy code.
-2. Paste code into a c# file (make sure the class name matches the file name).
-3. Call functions inside the class (function names are based on group names).
+2. Paste code into a C# file - make sure the class name matches the file name.
+3. Call functions inside the class - function names are based on group names.
 
 ## Hotkeys
 

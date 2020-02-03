@@ -1,39 +1,37 @@
 ### The Ease Transitions Editor can be found under _[Tools/Ease Transitions Editor]_
 
-<img align="middle" width="584" height="124" src="https://cdn.discordapp.com/attachments/672601762540027904/673491801386123304/Open_Location.png">
+<img align="middle" width="" src="https://cdn.discordapp.com/attachments/673843892621148160/673926366835507219/Open_Location.png">
 
-⠀  
 Using the editor window requires a ScriptableObject file to save data to.  
-One can be created in assets _**[Create/Ease Transitions Data]**_.  
-It is recommended to keep these files in an _**/Editor**_ folder as they are not used at runtime.
+One can be created at _**[Create/Ease Transitions Data]**_.  
+Further setup instructions can be found in the [Setup Guide](https://github.com/Misteeps/Ease-Transitions-System/wiki/Setup-Guide#editor-window-setup).
 
 ***
 
-<img align="right" width="321" height="577" src="https://cdn.discordapp.com/attachments/672601762540027904/673514232339496970/Overview.png">
+<img align="right" width="50%" src="https://cdn.discordapp.com/attachments/673843892621148160/673926440730886164/Sections.png">
 
-## <img align="middle" width="280" height="36" src="https://cdn.discordapp.com/attachments/672601762540027904/673524277928001576/Section_1_-_Window_Tab.png">
+## <img align="middle" width="40%" src="https://cdn.discordapp.com/attachments/673843892621148160/673926453733228564/Section_1_-_Window_Tab.png">
 
 The **Window Tab** can be used to drag and drop the window.  
+Right-clicking it will bring up a context menu with 2 custom functions.
 
-Right-clicking it will bring up a context menu with 2 custom functions.   
-
-<img align="middle" width="321" height="122" src="https://cdn.discordapp.com/attachments/672601762540027904/673531380273119283/Section_1_-_Window_Tab_-_Context_Menu.png">
+<img align="middle" width="40%" src="https://cdn.discordapp.com/attachments/673843892621148160/673926388751007755/Section_1_-_Window_Tab_-_Context_Menu.png">
 
 > **Refresh Data File**  
 > Useful for when editing any of the ETS.cs files.  
-> Try this if Null Reference Errors pop up when using the editor window.  
+> Try this if Null Reference Errors pop up when using the editor window.
 
 > **Clear Selected**  
 > For when the selected group/object no longer exists.  
-> Use this if the editor window is broken and Out of Range Errors pop up constantly while using the editor window.  
+> Use this if the editor window is broken and Out of Range Errors pop up constantly while using the editor window.
 
-## <img align="middle" width="280" height="36" src="https://cdn.discordapp.com/attachments/672601762540027904/673531660628656178/Section_2_-_Address_Bar.png">
+## <img align="middle" width="40%" src="https://cdn.discordapp.com/attachments/673843892621148160/673926466722857013/Section_2_-_Address_Bar.png">
 
 The **Address Bar** shows what is currently selected and any file, group, or object linked to it.
 
 Clicking on the address bar will select whatever is clicked.  
 
-## <img align="middle" width="280" height="36" src="https://cdn.discordapp.com/attachments/672601762540027904/673531669520580608/Section_3_-_List.png">
+## <img align="middle" width="40%" src="https://cdn.discordapp.com/attachments/673843892621148160/673926475728158720/Section_3_-_List.png">
 
 The **List** shows a list of all the groups and objects in the data file.  
 It can be used to add, remove, and overall organize groups and objects.  
@@ -41,11 +39,11 @@ It can be used to add, remove, and overall organize groups and objects.
 Right-clicking a group or object brings up a context menu.  
 Hotkeys affect the list are at the bottom of the page.
 
-## <img align="middle" width="280" height="36" src="https://cdn.discordapp.com/attachments/672601762540027904/673531685782028299/Section_5_-_Header.png">
+## <img align="middle" width="40%" src="https://cdn.discordapp.com/attachments/673843892621148160/673926487677599744/Section_4_-_Header.png">
 
 The **Header** shows the selection's name and/or reference.  
 
-## <img align="middle" width="280" height="36" src="https://cdn.discordapp.com/attachments/672601762540027904/673531700453834753/Section_6_-_Content_Box.png">
+## <img align="middle" width="40%" src="https://cdn.discordapp.com/attachments/673843892621148160/673926496892485632/Section_5_-_Content_Box.png">
 
 A **Context Box** holds the options or data of a specific setting/type.  
 
@@ -85,7 +83,7 @@ Sets the start/end of every listed field to the current values in the GameObject
 Sets the ease options for the transition.  
 Each field can have a seperate ease if the **[Singular Ease]** setting is disabled.  
 
-## <img align="middle" width="280" height="36" src="https://cdn.discordapp.com/attachments/672601762540027904/673531709366599681/Section_7_-_Export_Code.png">
+## <img align="middle" width="40%" src="https://cdn.discordapp.com/attachments/673843892621148160/673926508485672991/Section_6_-_Export_Code.png">
 
 The **Export Code Box** is a context box that allows the user to copy and paste the transition code into their project.  
 This template code automates the collection and transition of GameObjects.  
@@ -100,7 +98,7 @@ The current selected will affect what code is displayed.
 
 ## Hotkeys
 
-Most Hotkeys are for list usage, whether the list is showing or not.  
+Most Hotkeys are for list usage, and will work even if the list is hidden.
 
 | Hotkey | Function |
 |---|---|

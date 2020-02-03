@@ -33,7 +33,7 @@ A [time scale](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scriptin
 
 ### The Update() function will iterate through the static list of tObjects.  
 
-<img align="right" width="25%" src="https://cdn.discordapp.com/attachments/673843892621148160/673935037145808906/Timed_Transition_Example.gif">
+<img align="right" width="20%" src="https://cdn.discordapp.com/attachments/673843892621148160/673935037145808906/Timed_Transition_Example.gif">
 
 > If the tObject has no more values to transition;  
 > Then it is removed from the static list.  

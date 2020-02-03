@@ -1,5 +1,6 @@
 ## Transition Objects
-**Transition Objects** _(aka tObjects)_ are data containers for transitioning GameObjects.  
+
+**[Transition Objects](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API)** _(aka tObjects)_ are data containers for transitioning GameObjects.  
 These contain:
 > - GameObject reference
 > - Supported components references
@@ -11,7 +12,7 @@ These contain:
 > And the Y Value is a specific field in the component  
 
 ## Transition Values
-**Transition Values** are data containers for fields in a component _(e.g., LocalScale.Y in Transform)_  
+**[Transition Values](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API)** are data containers for fields in a component _(e.g., LocalScale.Y in Transform)_  
 These contain:
 > - Ease function
 > - Duration in seconds
@@ -21,18 +22,18 @@ These contain:
 
 ## Initializing The Transition
 
-Transitions are initialized by SetTransition().  
+Transitions are initialized by [SetTransition()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API).  
 Initialized tObjects are put into a static list to be iterated through.  
 
 ## EaseTransitions Class
 This is responsible for transitioning tObjects in the static list.  
  
-The static list responsible for collecting tObjects is found here.  
-A global time scale variable is also found here.  
-
-<img align="right" width="280" height="652" src="https://cdn.discordapp.com/attachments/672601762540027904/673450334441439242/Transition_Example.gif">
+The [static list](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API) responsible for collecting tObjects is found here.  
+A [time scale](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API) variable is also found here.  
 
 ### The Update() function will iterate through the static list of tObjects.  
+
+<img align="right" width="25%" src="https://cdn.discordapp.com/attachments/673843892621148160/673935037145808906/Timed_Transition_Example.gif">
 
 > If the tObject has no more values to transition;  
 > Then it is removed from the static list.  
@@ -42,16 +43,14 @@ A global time scale variable is also found here.
 
 ### Each tObject will iterate through its values list.
 
-> If this is the first time the value is getting incremented, SetTimer() will be called.  
-> SetTimer() uses the inverted ease function to set the timer based on where the current value is.  
+> If this is the first time the value is getting incremented, [SetTimer()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API) will be called.  
+> [SetTimer()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API) uses the inverted ease function to set the timer based on where the current value is.  
 
-> The transitions will never be longer than the set duration, and can happen even if the value is on the opposite side of the end value. This is done by setting a new start value if the current value is out of bounds.   
-> * If the value is past the start value;  
-> The current value is the new start.  
-> * If the value is past the end value;  
-> The start value is flipped across the end value.  
+> The transitions will never be longer than the set duration, and can happen even if the value is on the opposite side of the end value. This is done by setting a new start value if the current value is out of bounds.  
+> * If the value is past the start value;  The current value is the new start.  
+> * If the value is past the end value;  The start value is flipped across the end value.  
 
-> Once timed, the timer will increment with Time.unscaledDeltaTime multiplied by the timeScale variable.  
+> Once timed, the timer will increment with Time.unscaledDeltaTime multiplied by the [time scale](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API) variable.  
 > With the new time, the transition value is put into EaseData().  
 > EaseData() uses the corresponding ease function to calculate and return the new value.  
 > The new value is set for the respective field and component it belongs to.  

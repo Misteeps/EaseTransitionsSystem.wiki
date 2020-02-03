@@ -89,11 +89,9 @@ Each field can have a seperate ease if the **[Singular Ease]** setting is disabl
 
 ## <img align="middle" width="40%" src="https://cdn.discordapp.com/attachments/673843892621148160/673926508485672991/Section_6_-_Export_Code.png">
 
-The **Export Code Box** is a context box that allows the user to copy and paste the transition code into their project.  
-This template code can perform the collection, initialization, and transition of GameObjects.
+The **Export Code Box** is a context box that allows the user to copy and paste the transition code into their project. This template code can perform the collection, initialization, and transition of GameObjects.
 
-Allowing the transitions to be pasted into code allows the most flexibility and customization for users.  
-Setup and customization of the code can be found in the [Setup Guide](https://github.com/Misteeps/Ease-Transitions-System/wiki/Setup-Guide#script-setup) and [Scripting API](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API).
+Allowing the transitions to be pasted into code allows the most flexibility and customization for users. Setup and customization of the code can be found in the [Setup Guide](https://github.com/Misteeps/Ease-Transitions-System/wiki/Setup-Guide#script-setup) and [Scripting API](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API).
 
 Users can select specific portions of the code or use the *Copy* button to copy everything.  
 The current selected will affect how much templated code is displayed.  

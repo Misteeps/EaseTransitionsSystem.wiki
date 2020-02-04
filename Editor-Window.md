@@ -59,8 +59,8 @@ The content box sometimes has a button to the right for specific actions.
 | List Width | Width of the list on the left in pixels |
 | Show Object Names | Show/Hide object names in the **GameObjects Content Box** when a group is selected |
 | Auto Sort Fields | If enabled, sorts the component fields in a [custom order](https://github.com/Misteeps/Ease-Transitions-System/wiki/Supported-Components) |
-| Find GameObjects | Finds and links all transition objects to corresponding GameObject in the current scene |
-| Check object Names | Renames all transition object's names to their corresponding GameObject name. Useful for renaming GameObjects in the scene |
+| Find GameObjects | Finds and links all transition objects to corresponding GameObject in the current scene, needs to be used every time the active scene is changed |
+| Check object Names | Renames all transition object's names to their corresponding GameObject name, useful for renaming GameObjects in the scene |
 | Stop All Transitions | Stops all ongoing test transitions |
 
 ### Groups

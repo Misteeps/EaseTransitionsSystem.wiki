@@ -8,6 +8,22 @@ More setup instructions can be found in the [Setup Guide](https://github.com/Mis
 
 ***
 
+The purpose of the editor window is to:
+- Allow organization of transitions with groups and objects.
+- Visualize and test transitions in the editor without having to use play.
+- Show templated code so that the user can copy and implement into their code with utmost flexibility and customization.
+
+Groups contains Objects that will be transitioned.  
+They can be renamed to whatever the user desires, and can hold as many GameObjects as needed.  
+
+Objects are simply data containers for GameObjects and their components.  
+Linking GameObjects can be done by dragging a GameObject from the scene heirchy into the object bar or via a search in the name bar.  
+
+Objects will only display the [supported components](https://github.com/Misteeps/Ease-Transitions-System/wiki/Supported-Components) that they have.  
+Each component can transition any of its [supported values](https://github.com/Misteeps/Ease-Transitions-System/wiki/Supported-Components) with a single ease defined in the Object or seperate eases from each other.  
+
+***
+
 <img align="right" width="50%" src="https://cdn.discordapp.com/attachments/673843892621148160/673926440730886164/Sections.png">
 
 ## <img align="middle" width="40%" src="https://cdn.discordapp.com/attachments/673843892621148160/673926453733228564/Section_1_-_Window_Tab.png">

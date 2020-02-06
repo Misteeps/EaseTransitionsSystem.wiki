@@ -114,7 +114,7 @@ This class is explained in [How ETS Works](https://github.com/Misteeps/Ease-Tran
 | Type | Name | Description |
 |---|---|---|
 | List<TransitionObjects> | tObjects | Contains TransitionObjects that are being transitioned |
-| float | timeScale | A time scalar affecting only transition (separate from Unity's own time scale) |
+| float | timeScale | A time scalar affecting only transition (separate from Unity's time scale) |
 
 ***
 

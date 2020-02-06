@@ -1,26 +1,26 @@
 ### Classes and Public Methods
 |  |  |
 |---|---|
-| [TransitionObject]() | Class that stores data for transitioning GameObjects |
-| - [SetTransition()]() | Sets a transition |
-| - [ClearTransition()]() | Clears a transition |
-| - [ClearAllTransitions()]() | Clears all transitions |
+| [TransitionObject](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#transitionobject) | Class that stores data for transitioning GameObjects |
+| - [SetTransition()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#settransition) | Sets a transition |
+| - [ClearTransition()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#cleartransition) | Clears a transition |
+| - [ClearAllTransitions()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#clearalltransitions) | Clears all transitions |
 
 |  |  |
 |---|---|
-| [TransitionValue]() | Class that stores data for transitioning values |
+| [TransitionValue](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#transitionvalue) | Class that stores data for transitioning values |
 
 |  |  |
 |---|---|
-| [EaseTransitions]() | Monobehaviour Class that performs the transitions |
-| - [GetField()]() | Gets value from a property |
-| - [SetField()]() | Sets a property value |
+| [EaseTransitions](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#easetransitions) | Monobehaviour Class that performs the transitions |
+| - [GetField()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#getfield) | Gets value from a property |
+| - [SetField()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#setfield) | Sets a property value |
 
 |  |  |
 |---|---|
-| [Ease]() | Static Class containing ease functions and calculations |
-| - [CalculateEase()]() | Returns value of an ease function |
-| - [CalculateEaseInverse()]() | Returns value of an inverted ease function |
+| [Ease](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#ease) | Static Class containing ease functions and calculations |
+| - [CalculateEase()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#calculateease) | Returns value of an ease function |
+| - [CalculateEaseInverse()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#calculateeaseinverse) | Returns value of an inverted ease function |
 
 ***
 ***

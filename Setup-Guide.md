@@ -106,16 +106,16 @@ Users looking for further customization and optimization of the code can look be
 
 ***
 
-The EaseTransitions script needs to be referenced.  
-Create a variable and drag the GameObject containing EaseTransitions script into the variable field.
+The [EaseTransitions](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#easetransitions) script needs to be referenced.  
+Create a variable and drag the GameObject containing [EaseTransitions](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#easetransitions) script into the variable field.
 
 ```csharp
 [SerializeField] private EaseTransitions ease;
 ```
 
 ⠀  
-Each GameObject being transitioned needs to be linked to a TransitionObject variable.  
-Creating a TransitionObject is done exactly the same way as creating other objects but with a GameObject parameter.  
+Each GameObject being transitioned needs to be linked to a [TransitionObject](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#transitionobject) variable.  
+Creating a [TransitionObject](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#transitionobject) is done exactly the same way as creating other objects but with a GameObject parameter.  
 
 ```csharp
 GameObject gameObject = GameObject.Find("Some GameObject");
@@ -123,7 +123,7 @@ TransitionObject transitionObject = new TransitionObject(gameObject);
 ```
 
 ⠀  
-The TransitionObject can then have its values transitioned with [SetTransition()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API).  
+The TransitionObject can then have its values transitioned with [SetTransition()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#settransition).  
 
 ```csharp
 transitionObject.SetTransition(TransformFields.PositionZ, EaseFunctions.Cubic, EaseDirection.Out, 2.5f, 0f, 100f);

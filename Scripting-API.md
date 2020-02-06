@@ -115,7 +115,7 @@ new TransitionValue(EaseFunctions, EaseDirection, float duration, float start, f
 # EaseTransitions
 
 Monobehaviour derived Class that performs transitions.  
-This class is explained in [How ETS Works](https://github.com/Misteeps/Ease-Transitions-System/wiki/How-ETS-Works).
+This class is explained in [How ETS Works](https://github.com/Misteeps/Ease-Transitions-System/wiki/How-ETS-Works#easetransitions-class).
 
 **Properties**
 

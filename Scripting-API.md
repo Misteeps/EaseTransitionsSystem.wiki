@@ -29,6 +29,10 @@
 
 Class that stores data for transitioning GameObjects.
 
+```csharp
+new TransitionObject(GameObject)
+```
+
 **Properties**
 
 | Type | Name | Description |
@@ -88,6 +92,10 @@ Clears all transtions by clearing the values dictionary.
 # TransitionValue
 
 Class that stores data for transitioning values.
+
+```csharp
+new TransitionValue(EaseFunctions, EaseDirection, float duration, float start, float end)
+```
 
 **Properties**
 

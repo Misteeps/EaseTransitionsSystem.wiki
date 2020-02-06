@@ -2,8 +2,10 @@
 
 <img align="middle" width="" src="https://cdn.discordapp.com/attachments/673843892621148160/673926366835507219/Open_Location.png">
 
+⠀  
 Using the editor window requires a ScriptableObject file to save data to.  
-One can be created at _**[Create/Ease Transitions Data]**_.  
+One can be created at _**[Create/Ease Transitions Data]**_.
+
 More setup instructions can be found in the [Setup Guide](https://github.com/Misteeps/Ease-Transitions-System/wiki/Setup-Guide#editor-window-setup).
 
 ***

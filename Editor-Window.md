@@ -115,7 +115,7 @@ Users can select specific portions of the code or use the *Copy* button to copy 
 The current selected will affect how much templated code is displayed.  
 > - If the data file is selected; all templated code will show.  
 > - If a group is selected; only the function linked to the group will show.  
-> - If an object is selected; only the [SetTransition()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API) lines will show.
+> - If an object is selected; only the [SetTransition()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#settransition) lines will show.
 
 **To Use:**
 1. Copy code.

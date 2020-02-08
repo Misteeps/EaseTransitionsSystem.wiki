@@ -2,13 +2,15 @@
 |  |  |
 |---|---|
 | [TransitionObject](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#transitionobject) | Class that stores data for transitioning GameObjects |
-| - [SetTransition()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#settransition) | Sets a transition |
-| - [ClearTransition()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#cleartransition) | Clears a transition |
-| - [ClearAllTransitions()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#clearalltransitions) | Clears all transitions |
+| - [SetTransition()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#settransition) | Sets and starts a transition |
+| - [ClearTransition()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#cleartransition) | Clears and stops a transition |
+| - [ClearAllTransitions()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#clearalltransitions) | Clears and stops all transitions |
 
 |  |  |
 |---|---|
 | [TransitionValue](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#transitionvalue) | Class that stores data for transitioning values |
+| - [SetTransition()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#settransition-1) | Sets and starts the transition |
+| - [ClearTransition()](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#cleartransition-1) | Clears and stops the transition value |
 
 |  |  |
 |---|---|
@@ -43,7 +45,7 @@ new TransitionObject(GameObject)
 | RectTransform { get; } | rectTransform | Reference to RectTransform Component |
 | Image { get; } | image | Reference to Image Component |
 | Text { get; } | text | Reference to Text Component |
-| Dictionary<Vector2Int, TransitionValues> | values | Stores all transitioning values |
+| Dictionary | values | Stores all transitioning values |
 | bool | pause | Pauses the transitioning values |
 
 ***
@@ -67,7 +69,7 @@ SetTransition(Vector2Int, EaseFunctions, EaseDirection, float duration, float st
 
 ### ClearTransition()
 
-Clears a transition by removing it from the values dictionary.
+Clears and stops a transition by removing it from the values dictionary.
 
 ```csharp
 ClearTransition(TransformFields)
@@ -84,7 +86,7 @@ ClearTransition(Vector2Int)
 
 ### ClearAllTransitions()
 
-Clears all transtions by clearing the values dictionary.
+Clears and stops all transtions by clearing the values dictionary.
 
 ***
 ***
@@ -94,7 +96,7 @@ Clears all transtions by clearing the values dictionary.
 Class that stores data for transitioning values.
 
 ```csharp
-new TransitionValue(EaseFunctions, EaseDirection, float duration, float start, float end)
+new TransitionValue(EaseFunctions, EaseDirection, float duration, float start, float end, float current)
 ```
 
 **Properties**
@@ -103,11 +105,35 @@ new TransitionValue(EaseFunctions, EaseDirection, float duration, float start, f
 |---|---|---|
 | EaseFunctions | ease | The function type that will be used to calculate the ease. |
 | EaseDirection | direction | [The direction that the ease is going in terms of speed |
-| float | duration { get; } | The time in seconds that the transition will take |
-| float | start { get; set; } | The start value of the full transition |
-| float | end { get; } | The end value of the transition |
+| float | duration | The time in seconds that the transition will take |
+| float | start | The start value of the full transition |
+| float | end | The end value of the transition |
+| float | current | The current value of the transition (not used when linked to tObjects) |
 | bool | timed | Checks if the timer is synced with the current value |
 | float | timer | The current time in the ease |
+
+***
+
+### SetTransition()
+
+Initializes the transition and puts the TransitionValue into EaseTransitions.tValues to get transitioned.
+
+```csharp
+SetTransition(EaseFunctions, EaseDirection, float duration, float start, float end)
+SetTransition(EaseFunctions, EaseDirection, float duration, float start, float end, float current)
+```
+
+If current is not defined, then current is set to the start.
+
+***
+
+### ClearTransition()
+
+Clears the TransitionValue from EaseTransitions.tValues, thus stopping the transition.
+
+```csharp
+ClearTransition()
+```
 
 ***
 ***
@@ -122,6 +148,7 @@ This class is explained in [How ETS Works](https://github.com/Misteeps/Ease-Tran
 | Type | Name | Description |
 |---|---|---|
 | List<TransitionObjects> | tObjects | Contains TransitionObjects that are being transitioned |
+| List<TransitionValues> | tValues | Contains TransitionValues (not linked to TransitionObjects) that are being transitioned |
 | float | timeScale | A time scalar affecting only transition (separate from Unity's time scale) |
 
 ***

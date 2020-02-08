@@ -55,14 +55,14 @@ new TransitionObject(GameObject)
 Initializes a TransitionValue in the values dictionary and puts the TransitionObject into EaseTransitions.tObjects to get transitioned.
 
 ```csharp
-SetTransition(TransformFields, EaseFunctions, EaseDirection, float duration, float start, float end)
-SetTransition(SpriteRendererFields, EaseFunctions, EaseDirection, float duration, float start, float end)
-SetTransition(RectTransformFields, EaseFunctions, EaseDirection, float duration, float start, float end)
-SetTransition(ImageFields, EaseFunctions, EaseDirection, float duration, float start, float end)
-SetTransition(TextFields, EaseFunctions, EaseDirection, float duration, float start, float end)
+SetTransition(TransformFields, EaseFunctions, EaseDirections, float duration, float start, float end)
+SetTransition(SpriteRendererFields, EaseFunctions, EaseDirections, float duration, float start, float end)
+SetTransition(RectTransformFields, EaseFunctions, EaseDirections, float duration, float start, float end)
+SetTransition(ImageFields, EaseFunctions, EaseDirections, float duration, float start, float end)
+SetTransition(TextFields, EaseFunctions, EaseDirections, float duration, float start, float end)
 
-SetTransition(ComponentTypes, int, EaseFunctions, EaseDirection, float duration, float start, float end)
-SetTransition(Vector2Int, EaseFunctions, EaseDirection, float duration, float start, float end)
+SetTransition(ComponentTypes, int, EaseFunctions, EaseDirections, float duration, float start, float end)
+SetTransition(Vector2Int, EaseFunctions, EaseDirections, float duration, float start, float end)
 ```
 
 ***
@@ -96,7 +96,7 @@ Clears and stops all transtions by clearing the values dictionary.
 Class that stores data for transitioning values.
 
 ```csharp
-new TransitionValue(EaseFunctions, EaseDirection, float duration, float start, float end, float current)
+new TransitionValue(EaseFunctions, EaseDirections, float duration, float start, float end, float current)
 ```
 
 **Properties**
@@ -104,7 +104,7 @@ new TransitionValue(EaseFunctions, EaseDirection, float duration, float start, f
 | Type | Name | Description |
 |---|---|---|
 | EaseFunctions | ease | The function type that will be used to calculate the ease. |
-| EaseDirection | direction | The direction that the ease is going in terms of speed |
+| EaseDirections | direction | The direction that the ease is going in terms of speed |
 | float | duration | The time in seconds that the transition will take |
 | float | start | The start value of the full transition |
 | float | end | The end value of the transition |
@@ -119,8 +119,8 @@ new TransitionValue(EaseFunctions, EaseDirection, float duration, float start, f
 Initializes the transition and puts the TransitionValue into EaseTransitions.tValues to get transitioned.
 
 ```csharp
-SetTransition(EaseFunctions, EaseDirection, float duration, float start, float end)
-SetTransition(EaseFunctions, EaseDirection, float duration, float start, float end, float current)
+SetTransition(EaseFunctions, EaseDirections, float duration, float start, float end)
+SetTransition(EaseFunctions, EaseDirections, float duration, float start, float end, float current)
 ```
 
 If current is not defined, then current is set to the start.
@@ -179,7 +179,7 @@ Static Class containing ease functions and calculations.
 Returns the Position value of a specific ease function and direction given the Time value.
 
 ```csharp
-CalculateEase(EaseFunctions, EaseDirection, float)
+CalculateEase(EaseFunctions, EaseDirections, float)
 ```
 
 ***
@@ -189,5 +189,15 @@ CalculateEase(EaseFunctions, EaseDirection, float)
 Returns the Time value of a specific ease function and direction given the Position value.
 
 ```csharp
-CalculateEaseInverse(EaseFunctions, EaseDirection, float)
+CalculateEaseInverse(EaseFunctions, EaseDirections, float)
+```
+
+***
+***
+
+### EaseFunctions & EaseDirections
+
+```csharp
+enum EaseFunctions { Linear, Quadratic, Cubic, Quartic, Quintic, Sine, Circular, Exponential, Elastic, Back, Bounce }
+enum EaseDirections { In, Out, InOut }
 ```

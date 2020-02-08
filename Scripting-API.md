@@ -108,7 +108,7 @@ new TransitionValue(EaseFunctions, EaseDirection, float duration, float start, f
 | float | duration | The time in seconds that the transition will take |
 | float | start | The start value of the full transition |
 | float | end | The end value of the transition |
-| float | current | The current value of the transition (unused when linked to tObjects) |
+| float | current | The current value of the transition (not used when linked to TransitionObjects) |
 | bool | timed | Checks if the timer is synced with the current value |
 | float | timer | The current time in the ease |
 

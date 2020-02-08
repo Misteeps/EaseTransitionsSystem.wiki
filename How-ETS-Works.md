@@ -63,7 +63,7 @@ Each tObject will iterate through its tValues dictionary.
 > The new value is set for the respective property and component it belongs to.
 
 ⠀  
-The examples to the right shows 4 diamonds, each being transitioned from 30 to 0 in 2 seconds.  
+The example gif shows 4 diamonds, each being transitioned from 30 to 0 in 2 seconds.  
 The timers at the bottom show that the diamonds close to the end do not take the full 2 seconds.  
 However, the diamonds further from the end past the start do not take more than 2 seconds.
 

@@ -70,6 +70,6 @@ However, the diamonds further from the end past the start do not take more than 
 ⠀  
 Update() then will iterate through the static list of tValues.
 
-Calculating each tValue is exactly similar to above.  
-But instead of setting the new value to a component property, the new value is set put in tValue.current.
+Calculating each tValue is exactly similar to above. But since it is not linked to a tObject,  
+Instead of setting the new value to a component property, the new value is set put in tValue.current.
 

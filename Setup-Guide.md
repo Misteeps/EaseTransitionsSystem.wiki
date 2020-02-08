@@ -106,6 +106,13 @@ Users looking for further customization and optimization of the code can look be
 
 ***
 
+Any script using ETS will need to declare usage at the top.
+
+```csharp
+using EaseTransitionsSystem;
+```
+
+⠀  
 The [EaseTransitions](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#easetransitions) script needs to be referenced.  
 Create a variable and drag the GameObject containing [EaseTransitions](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#easetransitions) script into the variable field.
 
@@ -127,6 +134,22 @@ The TransitionObject can then have its values transitioned with [SetTransition()
 
 ```csharp
 transitionObject.SetTransition(TransformFields.PositionZ, EaseFunctions.Cubic, EaseDirection.Out, 2.5f, 0f, 100f);
+```
+
+⠀  
+To transition simple float numbers that are not linked to a GameObject component,  
+A TransitionValue can be created and then be set with a transition.
+
+```csharp
+tValue = new TransitionValue();
+tValue.SetTransition(EaseFunctions.Quadratic, EaseDirections.InOut, 2.5f, 0f, 30f, 10f);
+```
+
+⠀  
+And then the tValues's current value can be accessed with it's [current](https://github.com/Misteeps/Ease-Transitions-System/wiki/Scripting-API#transitionvalue) variable
+
+```csharp
+float myFloat = tValue.current;
 ```
 
 ⠀  

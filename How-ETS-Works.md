@@ -37,7 +37,7 @@ A time scale variable is also found here.
 As a Monobehaviour derived class, this can be disabled so that Update() will not run every frame.
 This is useful for when there are no GameObjects or numbers being transitioned.
 
-<img align="right" width="30%" src="https://cdn.discordapp.com/attachments/673843892621148160/673935037145808906/Timed_Transition_Example.gif">
+<img align="right" width="20%" src="https://cdn.discordapp.com/attachments/673843892621148160/676080010741809162/Timed_Diamonds.gif">
 
 Update() will iterate through the static list of tObjects first.
 

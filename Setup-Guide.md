@@ -1,10 +1,10 @@
-
-
 ## Installation
 
 ~~Download and install ETS straight from the Unity Asset Store.~~ _(Coming soon)_  
 _**or**_  
-Download ~~from releases~~ and extract the **editor folder** and the **two .CS files** into your Unity project's assets folder.
+Download [from releases](https://github.com/Misteeps/Ease-Transitions-System/releases/tag/v1.0) and extract the contents into your Unity project's assets folder.  
+
+The ETS folder should contain an **/Editor folder** and two **.cs files**.
 
 <img align="middle" width="" src="https://cdn.discordapp.com/attachments/673843892621148160/673926333365223464/Extract_Files.png">
 

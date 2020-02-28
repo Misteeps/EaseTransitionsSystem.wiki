@@ -1,6 +1,6 @@
 ## Installation
 
-~~Download and install ETS straight from the Unity Asset Store.~~ _(Coming soon)_  
+[Download and install ETS straight from the Unity Asset Store](https://assetstore.unity.com/packages/slug/162868).  
 _**or**_  
 Download [from releases](https://github.com/Misteeps/Ease-Transitions-System/releases/tag/v1.0) and extract the contents into your Unity project's assets folder.  
 

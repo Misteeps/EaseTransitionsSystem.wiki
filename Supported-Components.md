@@ -6,6 +6,13 @@
         EulerAnglesX, EulerAnglesY, EulerAnglesZ,
         LocalEulerAnglesX, LocalEulerAnglesY, LocalEulerAnglesZ,
         LocalScaleX, LocalScaleY, LocalScaleZ
+## Camera
+        BackgroundColorRed, BackgroundColorGreen, BackgroundColorBlue, BackgroundColorAlpha,
+        FieldOfView, OrthographicSize
+## Light
+        ColorRed, ColorGreen, ColorBlue, ColorAlpha,
+        Intensity,
+        ShadowStrength
 ## SpriteRenderer
         ColorRed, ColorGreen, ColorBlue, ColorAlpha,
         SizeX, SizeY
@@ -24,6 +31,8 @@
         AnchorMaxX, AnchorMaxY,
         OffsetMinX, OffsetMinY,
         OffsetMaxX, OffsetMaxY
+## CanvasGroup
+        Alpha
 ## Image
         ColorRed, ColorGreen, ColorBlue, ColorAlpha,
         Fill
